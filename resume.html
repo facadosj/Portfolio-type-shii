@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facados Emmanuel - Resume</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            background-color: #ffffff;
+            color: #111111;
+        }
+        .resume-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .resume-header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+        }
+        .resume-header h1 {
+            margin: 0 0 5px 0;
+            font-size: 28px;
+        }
+        .resume-contact {
+            font-size: 14px;
+            margin-top: 10px;
+        }
+        .resume-contact p {
+            margin: 5px 0;
+        }
+        .resume-section {
+            margin-bottom: 25px;
+        }
+        .resume-section h2 {
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+            color: #222;
+        }
+        .resume-item {
+            margin-bottom: 15px;
+        }
+        .resume-item h3 {
+            font-size: 14px;
+            margin: 0;
+            font-weight: bold;
+        }
+        .resume-item .subtitle {
+            font-size: 13px;
+            color: #666;
+            font-style: italic;
+            margin: 5px 0;
+        }
+        .resume-item ul {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        .resume-item li {
+            margin: 5px 0;
+            font-size: 13px;
+        }
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+        .skills-list li {
+            list-style: none;
+            font-size: 13px;
+        }
+        .print-button {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .print-button button {
+            padding: 10px 20px;
+            background-color: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .print-button button:hover {
+            background-color: #555;
+        }
+        @media print {
+            .print-button {
+                display: none;
+            }
+            body {
+                background: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="print-button">
+            <button onclick="window.print()">Print Resume</button>
+        </div>
+
+        <div class="resume-header">
+            <h1>FACADOS EMMANUEL</h1>
+            <div class="resume-contact">
+                <p>Lagos, Nigeria</p>
+                <p>Email: emmanuelfacados@gmail.com</p>
+                <p>GitHub: github.com/FACADOS-EMMANUEL | LinkedIn: linkedin.com/in/facados-emmanuel/</p>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2>PROFESSIONAL SUMMARY</h2>
+            <p>Frontend Developer with over 3 years of experience building scalable and high-performance web applications using React, Vue, and TypeScript. Experienced in designing clean frontend architectures, building reusable components, and delivering seamless user experiences. Passionate about performance optimization, testing, and writing maintainable code.</p>
+        </div>
+
+        <div class="resume-section">
+            <h2>SKILLS</h2>
+            <ul class="skills-list">
+                <li>• JavaScript, TypeScript</li>
+                <li>• React, Vue, Next.js</li>
+                <li>• Redux, Vuex, Pinia</li>
+                <li>• Tailwind CSS</li>
+                <li>• Jest, Vue Test Utils, TDD</li>
+                <li>• Capacitor.js</li>
+            </ul>
+        </div>
+
+        <div class="resume-section">
+            <h2>WORK EXPERIENCE</h2>
+            
+            <div class="resume-item">
+                <h3>Frontend Developer – Pertinence (Full-Time)</h3>
+                <div class="subtitle">Jan 2023 – Present</div>
+                <ul>
+                    <li>Led frontend architecture for Realvest 5.0, designing scalable folder structures and reusable components.</li>
+                    <li>Built Referral, Wallet, Marketplace, Subscription, Profile, and Dashboard modules.</li>
+                    <li>Developed the administrative dashboard for managing the platform.</li>
+                    <li>Implemented unit testing using Jest and Vue Test Utils.</li>
+                    <li>Compiled the web app into Android and iOS applications using Capacitor.js.</li>
+                    <li>Rebuilt Greenland using Realvest 5.0 architecture as base, focusing on UI changes and feature delivery.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Frontend Developer – Dwayremit (Contract)</h3>
+                <div class="subtitle">Jan 2023 – Mar 2024</div>
+                <ul>
+                    <li>Maintained customer web app, admin dashboard, and payment links.</li>
+                    <li>Integrated multiple secure payment gateways to improve transaction flow.</li>
+                    <li>Built rate calculator and treasury module for currency transactions and conversions.</li>
+                    <li>Developed compliance module to support AML processes.</li>
+                    <li>Created a JavaScript SDK for merchant integrations.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2>LEADERSHIP & VOLUNTEER EXPERIENCE</h2>
+            
+            <div class="resume-item">
+                <h3>Frontend Developer Mentor – Quanta Africa (Volunteer)</h3>
+                <div class="subtitle">Mar 2022 – Jun 2022</div>
+                <ul>
+                    <li>Designed a 3-month frontend curriculum (HTML, CSS, JavaScript).</li>
+                    <li>Mentored 10 students into frontend development and continued guidance after the program.</li>
+                </ul>
+            </div>
+
+            <div class="resume-item">
+                <h3>Academic Director – NASS OAU (Volunteer)</h3>
+                <div class="subtitle">Mar 2019 – Dec 2019</div>
+                <ul>
+                    <li>Organized tutorial structures across the Faculty of Science for freshmen.</li>
+                    <li>Mediated academic disputes between students and lecturers.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="resume-section">
+            <h2>EDUCATION</h2>
+            <div class="resume-item">
+                <h3>B.Sc. Agricultural Economics</h3>
+                <div class="subtitle">2024</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "kehinde-portfolio",
+  "version": "1.0.0",
+  "description": "Frontend Engineer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": ["portfolio", "frontend", "engineer"],
+  "author": "Facados Emmanuel",
+  "license": "MIT"
+}
